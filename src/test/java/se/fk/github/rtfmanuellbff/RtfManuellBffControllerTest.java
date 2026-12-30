@@ -301,12 +301,9 @@ class RtfManuellBffControllerTest
    }
 
    @Test
-   void getUppgiftsbeskrivning_returns500_whenBackendConnectionReset()
+   @DisplayName("RTFB-FR-03.2: GET /api/uppgiftsbeskrivning/{uppgiftskategori} returnerar 502 när anslutningen till backend bryts")
+   void getUppgiftsbeskrivning_returns502_whenBackendConnectionReset()
    {
-      // In this fk-logging version, a connection reset surfaces as a bare NPE from
-      // LoggingContextClientResponseFilter with no suppressed IOException, so the framework's
-      // masked-network-error detection (GlobalExceptionMapper.isNetworkError) doesn't match it
-      // and it falls through to the generic 500 branch rather than 502.
       WireMockTestResource.getServer().stubFor(get(urlEqualTo("/utokadUppgiftsbeskrivning"))
             .willReturn(aResponse().withFault(com.github.tomakehurst.wiremock.http.Fault.CONNECTION_RESET_BY_PEER)));
 
@@ -314,8 +311,8 @@ class RtfManuellBffControllerTest
             .when()
             .get("/api/uppgiftsbeskrivning/RTF_MANUELL")
             .then()
-            .statusCode(500)
-            .body("error", equalTo("Internal server error"));
+            .statusCode(502)
+            .body("error", equalTo("Upstream unavailable"));
    }
 
    @Test

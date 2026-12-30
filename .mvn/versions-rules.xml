@@ -1,10 +1,4 @@
 <ruleset>
   <rules>
-    <!-- 0.0.5 innehåller en breaking change — LoggingContextClientResponseFilter kastar NPE vid connection reset, se FKPOC-1682 -->
-    <rule groupId="se.fk.rimfrost.framework.bff" artifactId="rimfrost-framework-bff">
-      <ignoreVersions>
-        <ignoreVersion>0.0.5</ignoreVersion>
-      </ignoreVersions>
-    </rule>
   </rules>
 </ruleset>
