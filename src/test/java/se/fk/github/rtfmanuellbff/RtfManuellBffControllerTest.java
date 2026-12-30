@@ -301,7 +301,7 @@ class RtfManuellBffControllerTest
    }
 
    @Test
-   @DisplayName("GET /api/uppgiftsbeskrivning/{uppgiftskategori} returnerar 502 när anslutningen till backend bryts")
+   @DisplayName("RTFB-FR-03.2: GET /api/uppgiftsbeskrivning/{uppgiftskategori} returnerar 502 när anslutningen till backend bryts")
    void getUppgiftsbeskrivning_returns502_whenBackendConnectionReset()
    {
       WireMockTestResource.getServer().stubFor(get(urlEqualTo("/utokadUppgiftsbeskrivning"))
