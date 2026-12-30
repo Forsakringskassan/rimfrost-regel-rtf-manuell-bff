@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-regel-rtf-manuell-bff.
 
+## 0.4.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-bff to 0.1.0 and rimfrost-regel-rtf-manuell-bff-openapi-jaxrs-spec to 0.2.1 ([84ac9](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/84ac9c832d45266) Ulf Slunga)  
+
 ## 0.4.0 (2026-12-30)
 
 ### Features
