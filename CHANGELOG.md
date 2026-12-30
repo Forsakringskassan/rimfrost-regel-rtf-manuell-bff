@@ -2,6 +2,27 @@
 
 Changelog of rimfrost-regel-rtf-manuell-bff.
 
+## 0.4.0 (2026-12-30)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([b455c](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/b455ca74ae386c7) Ulf Slunga)  
+-  lägg till dep-check workflow för interna beroenden ([9cf1b](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/9cf1b6bc5c649e2) Ulf Slunga)  
+-  lägg till dep-check workflow för interna beroenden ([f68ab](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/f68ab489e276acc) Ulf Slunga)  
+
+### Bug Fixes
+
+-  add RTFB-FR-03.2 requirement ID to @DisplayName in controller test ([c6ada](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/c6adabae948920b) Ulf Slunga)  
+-  migrate rimfrost-framework-bff to 0.0.5 (FKPOC-1682) ([689d5](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/689d5337fe20b7d) Ulf Slunga)  
+-  **deps**  update dependency se.fk.rimfrost.regel.rtf.manuell.bff:rimfrost-regel-rtf-manuell-bff-openapi-jaxrs-spec to v0.2.0 ([2c038](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/2c03801ac3b01a3) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([c03ca](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/c03ca221cd97809) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([65014](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/6501466d332fcd0) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([328e4](https://github.com/Forsakringskassan/rimfrost-regel-rtf-manuell-bff/commit/328e4f8dfd86a0a) renovate[bot])  
+## rimfrost-1_3 (2026-11-19)
+
 ## 0.3.0 (2026-11-19)
 
 ### Features
